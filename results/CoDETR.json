@@ -1,0 +1,11 @@
+{
+ "model": "CoDETR",
+ "mAP50": 0.9569,
+ "pass": true,
+ "threshold": 0.6,
+ "config": "projects/CO-DETR/configs/codino/co_dino_5scale_r50_8xb2_1x_coco.py",
+ "init": "mmdet/co_dino_5scale_r50_1x.pth",
+ "epochs": 30,
+ "seed": 0,
+ "commit": "44ebd17b145c2372c4b700bfb9cb20dbd28ab64a"
+}
